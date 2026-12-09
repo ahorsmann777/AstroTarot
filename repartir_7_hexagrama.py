@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reparte 7 cartas sobre un hexagrama unicursal con los símbolos de los planetas.
+Reparte 7 cartas sobre un hexagrama unicursal con los símbolos de los planetas.
 
 Las 6 cartas exteriores ocupan los vértices y la séptima queda en el centro.
 Sobre cada carta se dibuja el símbolo planetario correspondiente.

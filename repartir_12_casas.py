@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Rueda de 12 secciones de 30 grados con una carta aleatoria y números romanos.
-
-Deriva de repartir_12_signos.py, sustituyendo los símbolos zodiacales por los
-números romanos del I al XII.
-
-Autor: Alejandro Horsmann
-MIT Licence
-"""
+#--------------------------------------------------------------------------------------#
+# Rueda de 12 secciones de 30 grados con una carta aleatoria y números de las 12 casas #
+#                                                                                      #
+# Autor: Alejandro Horsmann                                                            #
+# MIT Licence                                                                          #
+#--------------------------------------------------------------------------------------#
 
 import tkinter as tk
 

@@ -18,12 +18,12 @@ python3 menu_inicio.py
   <img src="docs/menu_inicio.png" alt="Menú de inicio de AstroTarot" width="520">
 </p>
 
-## Rueda de 36 cartas
+## Rueda de 36 cartas por decanato
 
 `repartir_36_decanatos.py` crea una ruda zodiacal dividida en **12 secciones de 30°**, 
 cada seccion se subdividen en **3 porciones de 10°** (36 decanatos en total, 3 por cada signo). 
 Al pulsar el botón **Repartir** se seleccionan **36 cartas de las 78** sin
-repetición, y se reparten 3 cartas por cada signo:
+repetición y aleatoreamente, y se reparten 3 cartas por cada signo:
 
 - 3 cartas por cada sección de 30°.
 - Una carta por cada decanato.
@@ -37,11 +37,10 @@ finas los decanatos.
   <img src="docs/rueda_36_decanatos.png" alt="Rueda de 36 cartas" width="520">
 </p>
 
-## Rueda de 12 cartas
+## Rueda de 12 signos zodiacales
 
 `repartir_12_signos.py` también crea una rueda dividida en **12 secciones de 30°** pero
-reparte **una carta aleatoria en cada sección**, también sin repetición. Las cartas se 
-colocan en el centro de cada sección.
+reparte **una carta aleatoria en cada signo**, también sin repetición y aleatoria.
 
 <p align="center">
   <img src="docs/rueda_12_signos.png" alt="Rueda de 12 cartas con signos zodiacales" width="520">
@@ -50,8 +49,7 @@ colocan en el centro de cada sección.
 ## Rueda de 12 casas
 
 `repartir_12_casas.py` es una variante de la rueda de 12
-cartas que sustituye los símbolos zodiacales por los **números de las casas de la I a la
-XII**, repartiendo una carta aleatoria por sección.
+cartas que sustituye los sigeles zodiacales por los **números de las 12 casas**, repartiendo una carta aleatoria por sección.
 
 <p align="center">
   <img src="docs/rueda_12_casas.png" alt="Rueda de 12 cartas con números romanos" width="520">
@@ -59,7 +57,7 @@ XII**, repartiendo una carta aleatoria por sección.
 
 ## Hexagrama unicursal de 7 cartas
 
-`repartir_7_hexagrama.py` dibuja un **hexagrama unicursal** y reparte 
+`repartir_7_hexagrama.py` dibuja un **hexagrama unicursal planetario** y reparte 
 **7 cartas aleatorias sin repetición**: una en cada uno de los **6
 vértices externos**  representando a los 6 planetas y una en el **centro**
 representando al sol.
@@ -77,15 +75,13 @@ el superior izquierdo y el **Sol** en el centro.
 
 - Interfaz gráfica ligera con Tkinter.
 - Reparto aleatorio **sin repetición** mediante `random.sample`.
-- Cuatro modalidades: 36 cartas en porciones de 10°, 12 cartas con símbolos
-  zodiacales, 12 cartas con números romanos o 7 cartas sobre un hexagrama
-  unicursal.
+- Cuatro modalidades: 36 cartas en los decanatos, 12 cartas con para los
+  zodiacales, 12 cartas para las 12 casa y 7 cartas sobre un hexagrama
+  unicursal planetario.
 - Cartas rotadas con `Pillow`; solo la rueda de 36 usa recorte elíptico, mientras
   que las ruedas de 12 y el hexagrama conservan bordes rectangulares con
   esquinas transparentes.
 - La ventana se **ajusta automáticamente a la resolución de la pantalla**;
-  todos los elementos de la rueda se escalan de forma proporcional.
-- Contador de repartos y total de cartas usado.
 
 ## Requisitos
 

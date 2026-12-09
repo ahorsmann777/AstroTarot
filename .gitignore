@@ -21,3 +21,4 @@ opencode -s *
 # --- Sistema operativo ---
 .DS_Store
 Thumbs.db
+.gitignore
